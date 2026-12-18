@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Curriculum Vitae — Lai Hai Linh | Beyond Borders</title>
+  <meta name="description" content="Curriculum Vitae of Lai Hai Linh — Global Business, Commercial Analysis & Business Research. View online or download the PDF.">
+  <meta name="author" content="Lai Hai Linh">
+  <meta name="theme-color" content="#071B2B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cv-page">
+  <a class="skip-link" href="#cvMain">Skip to content</a>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="CV page">
+      <a class="nav__brand" href="index.html#home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle class="brand-mark__ring" cx="12" cy="12" r="10.25"/><path class="brand-mark__ticks" d="M12 1.75v2.1M12 20.15v2.1M1.75 12h2.1M20.15 12h2.1"/><g class="brand-mark__needle"><path class="brand-mark__north" d="M12 4.6l2.35 7.4h-4.7z"/><path class="brand-mark__south" d="M12 19.4l-2.35-7.4h4.7z"/></g><circle class="brand-mark__hub" cx="12" cy="12" r="1.15"/></svg></span>
+        <span class="nav__brand-text"><span>LAI HAI LINH</span><span class="nav__brand-suffix"> — GLOBAL BUSINESS</span></span>
+      </a>
+      <a class="cv-back" href="index.html#contact"><span aria-hidden="true">←</span> Back to portfolio</a>
+    </nav>
+  </header>
+
+  <main id="cvMain" class="cv" tabindex="-1">
+    <div class="container cv__inner">
+      <header class="cv__head">
+        <h1 class="cv__title">Curriculum Vitae</h1>
+        <p class="cv__subtitle">Lai Hai Linh — Global Business, Commercial Analysis &amp; Business Research.</p>
+        <div class="cv__actions">
+          <a class="btn btn--teal cv__btn" href="assets/documents/Lai_Hai_Linh_CV_2026.pdf" download="Lai_Hai_Linh_CV_2026.pdf">
+            <span>Download CV (PDF)</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 3v10M4 9l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <a class="btn btn--ghost cv__btn" href="assets/documents/Lai_Hai_Linh_CV_2026.pdf" target="_blank" rel="noopener">
+            <span>Open in new tab</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3h8v8M13 3L4 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span class="visually-hidden"> (PDF, opens in a new tab)</span>
+          </a>
+        </div>
+        <p class="cv__meta">PDF · 1 page · 85 KB</p>
+      </header>
+
+      <section class="cv__viewer" aria-label="CV document viewer">
+        <iframe class="cv__frame" id="cvFrame" src="assets/documents/Lai_Hai_Linh_CV_2026.pdf#navpanes=0&amp;view=FitH" title="Curriculum Vitae of Lai Hai Linh (PDF)"></iframe>
+        <div class="cv__fallback" id="cvFallback" hidden>
+          <p>Your browser cannot display the PDF inside this page. Open it in a new tab or download it instead.</p>
+          <a class="btn btn--teal cv__btn" href="assets/documents/Lai_Hai_Linh_CV_2026.pdf" target="_blank" rel="noopener">
+            <span>Open the CV (PDF)</span>
+            <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M5 3h8v8M13 3L4 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+        </div>
+      </section>
+      <p class="cv__hint" id="cvHint">Use the viewer's own controls to scroll and zoom. If the CV does not appear, choose Open in new tab.</p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>Beyond Borders — e-portfolio of Lai Hai Linh · Bachelor of Business (Global Business), RMIT University Vietnam.</p>
+      <a class="back-top" href="index.html#contact"><span aria-hidden="true">←</span> Back to portfolio</a>
+    </div>
+  </footer>
+
+  <script>
+    /* Phones and tablets (incl. iPadOS) and browsers without a built-in PDF viewer cannot embed
+       the PDF reliably: show a clear link instead of an empty or first-page-only frame. */
+    (function () {
+      var ua = navigator.userAgent || "";
+      var mobile = /Android|iPhone|iPad|iPod|Mobile/i.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+      var inline = !mobile && (typeof navigator.pdfViewerEnabled === "boolean" ? navigator.pdfViewerEnabled : true);
+      if (inline) return;
+      var frame = document.getElementById("cvFrame");
+      if (frame) frame.parentNode.removeChild(frame);
+      document.getElementById("cvFallback").hidden = false;
+      document.getElementById("cvHint").hidden = true;
+    })();
+  </script>
+</body>
+</html>
